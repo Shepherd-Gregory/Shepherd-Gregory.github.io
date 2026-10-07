@@ -51,7 +51,7 @@ My research interests include active perception, life-long learning, and control
 
  **Journal Editors**: **Biomimetic Intelligence and Robotics (BiRob)**, Young Editorial Board; **IET Cyber-Systems and Robotics (IET-CSR)**, Young Editorial Board.
 
-**Conference Editors**: **ICRA, Associate Editor** (2025, 2026);  **RO-MAN**, Associate Editor (2024, 2025, 2026); **SII 2026**, Associate Editor.
+**Conference Editors**: **ICRA, Associate Editor** (2025-2027);  **RO-MAN**, Associate Editor (2024-2026); **SII 2026**, Associate Editor.
 
 <b>Conference Services</b>: ICRA 2024, Session Co-Chair; ICUS 2024/2025, PC Member/Invited Session Chair; IROS 2025, Session Chair
 
@@ -73,6 +73,7 @@ My research interests include active perception, life-long learning, and control
 
 <h2>Talks and presentations</h2>
 
+- 2026-06-18: On-site talk at Yuelu Mountain High-end Forum held by the AI and Robotics College, Hunan University (Invited by Prof. Huan Yin) [Link](https://mp.weixin.qq.com/s/6EQV9F1nnBOJqhZqekoOKg)
 - 2025-04-02: On-site talk at [SRIAS](https://srias.tongji.edu.cn/main.htm) of Tongji University. (Invited by Prof. Bin He)
 
 - **ICRA 2024 (Yokohama, Japan)** - CARE: Confidence-rich autonomous robot exploration using Bayesian kernel inference and optimization. [Video](https://youtu.be/xM2NbAQnvgs)
