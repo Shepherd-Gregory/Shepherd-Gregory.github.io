@@ -67,7 +67,7 @@
 }
 
 @Article{bai2022hierarchical,
-  author    = {Bai, Ruofei and Zheng<sup>#</sup>, Ronghao and Xu, Yang and Liu, Meiqin and Zhang, Senlin},
+  author    = {Bai, Ruofei and Zheng, Ronghao and Xu, Yang and Liu, Meiqin and Zhang, Senlin},
   journal   = {Robotics and Autonomous Systems},
   title     = {Hierarchical Multi-robot Strategies Synthesis and Optimization under Individual and Collaborative Temporal Logic Specifications},
   year      = {2022},
@@ -218,4 +218,18 @@
   publisher = {IEEE},
 }
 
+@Article{zhu2026ijrr,
+author = {Zhu, Shaohao and Xu, Yang and Bai, Ruofei and Li, Liang and Chen, Jiming and Xie, Lihua and Xu, Jinming},
+title ={Learning generalizable policies with multi-task pre-training for multi-robot exploration},
+journal = {The International Journal of Robotics Research},
+volume = {0},
+number = {0},
+pages = {02783649261505905},
+year = {2026},
+abbr = {ijrr_zhu},
+code = {https://github.com/DuangZhu/MAexp},
+doi = {10.1177/02783649261505905},
+webpage = {https://doi.org/10.1177/02783649261505905},
+    abstract = { Multi-robot exploration is crucial for various robotic applications, particularly in large and unknown environments. Compared to most non-learning robot exploration methods, multi-agent reinforcement learning (MARL) enables efficient decision-making through a single forward propagation while offering the potential for high-quality decisions. However, current MARL-based methods often struggle to learn generalizable policies due to the large action space and the non-stationarity induced by the effect of teammates’ actions on individual agent’s reward. To address this, we propose a novel training pipeline that leverages multi-task pre-training to enhance the generalizability of the exploration policy. In particular, we design a decision-related task to guide agents toward valuable regions of the action space, along with two perception-related tasks—map prediction and state estimation—that enhance their awareness of teammate actions and the incremental map. The policy is then optimized with MARL to achieve robust long-horizon behavior and mitigate distribution shift relative to the pre-training data. To further facilitate efficient policy training and evaluation, we develop MAexp 2.0, a generic platform that achieves 40x faster online sampling compared to existing platforms, and integrates various scenarios, planning-based methods, pre-training techniques, and MARL algorithms. Our experiments demonstrate up to a 60\% improvement in success rates in unseen environments compared to previous MARL-based methods, and show strong generalization across diverse simulated and real-world deployments. },
+}
 @Comment{jabref-meta: databaseType:bibtex;}
