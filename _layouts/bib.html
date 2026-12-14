@@ -123,6 +123,21 @@ https://github.com/Mayankm96/Mayankm96.github.io/blob/source/_layouts/bib.html -
     {% if entry.code %}
       [<a href="{{ entry.code }}" target="_blank">Code</a>]
     {% endif %}
+	{% if entry.benchmark %}
+	  [<a href="{{ entry.benchmark }}" target="_blank">Benchmark</a>]
+	{% endif %}
+	{% if entry.huggingface %}
+	  [<a href="{{ entry.huggingface }}" target="_blank">Hugging Face</a>]
+	{% endif %}
+	{% if entry.demo %}
+      [<a href="{{ entry.demo }}" target="_blank">Demo</a>]
+	{% endif %}
+	{% if entry.dataset %}
+      [<a href="{{ entry.dataset }}" target="_blank">Dataset</a>]
+	{% endif %}
+
+</span>
+
     </span>
 
     <!-- Hidden abstract block -->

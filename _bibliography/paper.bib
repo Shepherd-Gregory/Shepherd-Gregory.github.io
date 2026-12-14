@@ -232,4 +232,20 @@ doi = {10.1177/02783649261505905},
 webpage = {https://doi.org/10.1177/02783649261505905},
     abstract = { Multi-robot exploration is crucial for various robotic applications, particularly in large and unknown environments. Compared to most non-learning robot exploration methods, multi-agent reinforcement learning (MARL) enables efficient decision-making through a single forward propagation while offering the potential for high-quality decisions. However, current MARL-based methods often struggle to learn generalizable policies due to the large action space and the non-stationarity induced by the effect of teammates’ actions on individual agent’s reward. To address this, we propose a novel training pipeline that leverages multi-task pre-training to enhance the generalizability of the exploration policy. In particular, we design a decision-related task to guide agents toward valuable regions of the action space, along with two perception-related tasks—map prediction and state estimation—that enhance their awareness of teammate actions and the incremental map. The policy is then optimized with MARL to achieve robust long-horizon behavior and mitigate distribution shift relative to the pre-training data. To further facilitate efficient policy training and evaluation, we develop MAexp 2.0, a generic platform that achieves 40x faster online sampling compared to existing platforms, and integrates various scenarios, planning-based methods, pre-training techniques, and MARL algorithms. Our experiments demonstrate up to a 60\% improvement in success rates in unseen environments compared to previous MARL-based methods, and show strong generalization across diverse simulated and real-world deployments. },
 }
+
+@Article{pang2026tits,
+  author={Pang, Bo and Xu, Yang and Chen, Jiming and Li, Liang},
+  journal={IEEE Transactions on Intelligent Transportation Systems}, 
+  title={PB-MOT++: Extending Pose-Aware Association to Trajectory-Centric Offline Optimization}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-12},
+  abbr = {pb_tits},
+  abstract={Reliable perception of dynamic traffic participants is essential for intelligent transportation systems and autonomous driving. While recent advances in 3D multi-object tracking (3D MOT) have substantially improved benchmark performance, trajectory fragmentation and identity inconsistency remain challenging under prolonged occlusion or sparse observations. Existing offline methods partially alleviate these issues through global matching or sequence-level refinement, yet many remain detection-centric and offer limited capability for active trajectory reconstruction. To address this problem, we propose PB-MOT++, a computationally efficient trajectory-centric offline optimization framework that extends our previous pose-aware tracker, PB-MOT. Instead of repeatedly operating on frame-wise detections, PB-MOT++ directly optimizes trajectories through an evidence-first four-stage pipeline: boundary recovery, topology repair, gap completion, and kinematic refinement. By separating structural restoration from geometric smoothing, the proposed framework effectively reduces error propagation and improves long-range trajectory consistency. Extensive experiments on the KITTI benchmark demonstrate the effectiveness of PB-MOT++. Our method achieves state-of-the-art performance with 83.16% HOTA and 87.23% AssA, while maintaining 2351.08 FPS on a CPU-only platform. These results show that high-fidelity offline trajectory optimization can substantially improve tracking quality with minimal computational overhead.},
+  webpage  = {https://ieeexplore.ieee.org/abstract/document/11746151},
+  benchmark = {https://www.cvlibs.net/datasets/kitti/eval_tracking_detail.php?result=c84c4a1ca8d9548e0647af9aeba0c276b805144a},
+  doi={10.1109/TITS.2026.3742450},
+}
+
 @Comment{jabref-meta: databaseType:bibtex;}
